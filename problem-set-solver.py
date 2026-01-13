@@ -20,6 +20,10 @@ from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn, TaskProgressColumn
 from rich.panel import Panel
 from rich.table import Table
+from dotenv import load_dotenv
+
+# Load env vars from .env file if present
+load_dotenv()
 
 # Initialize rich console for beautiful CLI output
 console = Console()
