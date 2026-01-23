@@ -168,7 +168,9 @@ Problem {problem.number}:
 
 {problem.raw_content if problem.raw_content else ""}
 
-Provide a step-by-step solution and clearly state your final answer."""
+Provide a step-by-step solution and clearly state your final answer. 
+For any complex math specifically where you need a calculator (such as decimals, high numbers, etc.) utilize your built-in code interpreter. 
+Use this step by step as you work through the problem, do not write one big code block for everything."""
 
         try:
             response = await self.client.messages.create(
